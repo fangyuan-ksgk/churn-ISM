@@ -55,7 +55,7 @@ Do the SAM-type methods in [`../method`](../method) make that churn smaller, wit
 6. **A hypothesis for MSAM:** it is the only method that perturbs **downhill**. Its look-ahead along −m points in the
    direction of the next update (Becker et al.), while every other method perturbs uphill.
 
-## In progress
+## In progress (full plan: [`plan.md`](plan.md))
 
 - **Sign ablation:** every method run with its perturbation flipped (`flip=True`), so SAM, SSAM, PSAM and RepSAM go
   downhill and MSAM goes uphill. ρ is re-tuned for each flipped arm. This tests whether the direction is what helps.
